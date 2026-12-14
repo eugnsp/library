@@ -15,6 +15,7 @@
 	- [Diffie–Hellman key exchange](#diffiehellman-key-exchange)
 - [Protocols](#protocols)
 	- [TLS](#tls)
+- [Quantum cryptography](#quantum-cryptography)
 
 ---
 
@@ -95,3 +96,11 @@
 :movie_camera:
 
 - P.Bindels. [*TLS cryptography for programmers*](https://www.youtube.com/watch?v=6_9ODzckrfc) – ACCU (2022)
+
+---
+
+## Quantum cryptography
+
+:movie_camera:
+
+- F.Wojcieszyn. [*Post-quantum cryptography for .NET developers*](https://www.youtube.com/watch?v=AsKq9XZL83Y) – NDC London (2025)

@@ -99,6 +99,7 @@ programming for games and science*](https://www.crcpress.com/GPGPU-Programming-f
 
 :movie_camera:
 
+- P.Hrenka. [*Floating points essentials*](https://www.youtube.com/watch?v=JafZRZM-o_8) – ACCU (2026)
 - E.Suvorov. [*Using floating-point: What works, what breaks, and why*](https://www.youtube.com/watch?v=m83TjrB6wYw) – CppCon (2025)
 - J.Gustafson. [*Beating floats at their own game*](https://www.youtube.com/watch?v=N05yYbUZMSQ) – HPC Advisory Council Australia Conference (2017)
 - J.Farrier. [*Demystifying floating point*](https://www.youtube.com/watch?v=k12BJGSc2Nc) – CppCon (2015)

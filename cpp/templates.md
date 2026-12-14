@@ -246,6 +246,10 @@ See also [*Concepts* – The standard library and proposals](core_language.md#co
 
 - [*Why do I have to access template base class members through the `this` pointer?*](https://stackoverflow.com/q/4643074) – Stack Overflow
 
+:movie_camera:
+
+- A.Kirsh. [*C++ templates: Two-phase lookup*](https://www.youtube.com/watch?v=rQgj9agTqok) – ACCU (2026)
+
 :anchor:
 
 - J.Wilkinson, J.Dehnert, M.Austern. [*A proposed new template compilation model*](http://www.open-std.org/JTC1/SC22/WG21/docs/papers/1996/N0906.pdf) – WG21/N0906

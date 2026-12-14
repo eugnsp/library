@@ -158,6 +158,10 @@ http://www.reedbeta.com/blog/data-oriented-hash-table/
 - E.Bendersky. [*Position independent code (PIC) in shared libraries*](https://eli.thegreenplace.net/2011/11/03/position-independent-code-pic-in-shared-libraries) (2011)
 - E.Bendersky. [*Position independent code (PIC) in shared libraries on x64*](https://eli.thegreenplace.net/2011/11/11/position-independent-code-pic-in-shared-libraries-on-x64) (2011)
 
+:movie_camera:
+
+- A.Lepisk. [*Linux shared libraries*](https://www.youtube.com/watch?v=IJASMkkGco8) – Sweden C++ (2026)
+
 #### Windows
 
 :link:
